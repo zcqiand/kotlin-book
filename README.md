@@ -16,7 +16,7 @@
 | 仓库名                            | 说明                                                             |
 | :-------------------------------- | :--------------------------------------------------------------- |
 | lab-management-system-kotlin      | 实验室管理系统（Ktor + Exposed + PostgreSQL），对应第 28~31 章     |
-| saas-identity-platform-kotlin     | SaaS 多租户身份平台（Ktor + JWT + 租户隔离），对应第 32~35 章      |
+| saas-identity-platform-kotlin     | SaaS 多租户多应用身份平台（Ktor + JWT + 租户隔离），对应第 32~35 章      |
 
 > 两个案例仓均为 clone 后按各自 README 启动即可跑通的完整工程，包含完整测试与质量门控（ktfmt / detekt / 编译 / 测试），无第三方 API Key 依赖。
 
