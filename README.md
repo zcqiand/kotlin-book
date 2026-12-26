@@ -1,43 +1,45 @@
-# Kotlin 从入门到项目实践 - 代码清单
+# Kotlin from Basics to Project Practice - Code Listings
 
-## 关于本书
+English | [日本語](README.ja.md) | [简体中文](README.zh-CN.md) | [繁體中文](README.zh-TW.md) | [Deutsch](README.de.md) | [Español](README.es.md)
 
-本书是一本基于 Kotlin 2.4.x（K2 编译器）+ JDK 21 的系统性 Kotlin 教程，全书四卷 35 章，从语言心智模型讲起，覆盖协程与结构化并发、Flow、Gradle 多模块工程化与 Ktor 服务端开发，最终落到两个企业级项目实战。面向零基础或仅有少量编程经验（如一点 Java 基础）的初学者，以及想从 Java 迁移到 Kotlin 的后端开发者。每个技术选型都附带适用场景与选择理由，每章交付一个可操作的成果。
+## About This Book
 
-## 本书特点
+This book is a systematic Kotlin tutorial built on Kotlin 2.4.x (the K2 compiler) + JDK 21. Its four volumes and 35 chapters start from the language's mental model, cover coroutines and structured concurrency, Flow, multi-module Gradle engineering, and Ktor server-side development, and culminate in two enterprise-grade project case studies. It is written for beginners with no background or only a little programming experience (such as a bit of Java), as well as backend developers who want to migrate from Java to Kotlin. Every technology choice comes with its applicable scenarios and rationale, and every chapter delivers one actionable result.
 
-- 基于当前稳定版 Kotlin 2.4.x（K2 编译器）与 JDK 21，示例代码全部从真实案例仓转写、可运行，无版本错位。
-- 决策框架驱动：空安全调用方式、作用域函数五选一、Flow 三种流选型等关键选型均给出决策框架，不只教怎么写，还教什么时候写、为什么这样写。
-- 以第 4 章空安全与第 16-17 章协程/结构化并发两道分水岭组织全书重点，帮助读者从「会写语法」进入「工程思维做事」。
-- 零基础与 Java 迁移双入口：从环境搭建讲起，不假设读者写过 Kotlin；有 Java 背景的读者可走第 19 章 Java 互操作专路与第 26 章 Spring Boot 4 桥接。
+## What Makes This Book Different
 
-## 案例仓库
+- Built on the current stable Kotlin 2.4.x (K2 compiler) and JDK 21; all sample code is transcribed from the real case repositories, is runnable, and has no version drift.
+- Decision-framework driven: for key choices such as null-safe call styles, picking one of the five scope functions, and choosing among the three Flow types, the book provides decision frameworks, teaching not only how to write code but also when to write it and why that way.
+- Organized around two watersheds, null safety in Chapter 4 and coroutines/structured concurrency in Chapters 16-17, to help readers move from "knowing the syntax" to "thinking like an engineer."
+- Two entry points for zero-background learners and Java migrants: the book starts from environment setup and assumes no prior Kotlin; readers with a Java background can take the dedicated Java interop path in Chapter 19 and the Spring Boot 4 bridge in Chapter 26.
 
-| 仓库名                            | 说明                                                             |
-| :-------------------------------- | :--------------------------------------------------------------- |
-| lab-management-system-kotlin      | 实验室管理系统（Ktor + Exposed + PostgreSQL），对应第 28~31 章     |
-| saas-identity-platform-kotlin     | SaaS 多租户多应用身份平台（Ktor + JWT + 租户隔离），对应第 32~35 章      |
+## Case Repositories
 
-> 两个案例仓均为 clone 后按各自 README 启动即可跑通的完整工程，包含完整测试与质量门控（ktfmt / detekt / 编译 / 测试），无第三方 API Key 依赖。
+| Repository | Description |
+| :--- | :--- |
+| lab-management-system-kotlin | Laboratory management system (Ktor + Exposed + PostgreSQL), Chapters 28-31 |
+| saas-identity-platform-kotlin | SaaS multi-tenant, multi-app identity platform (Ktor + JWT + tenant isolation), Chapters 32-35 |
 
-## 代码清单说明
+> Both case repositories are complete projects that run out of the box after cloning and following their own READMEs. They include full tests and quality gates (ktfmt / detekt / compilation / tests) and require no third-party API keys.
 
-本书所有代码清单均收录于本目录，对应书稿中「代码清单 N-M」标题块。
+## About the Code Listings
 
-### 运行环境
+All code listings in this book are collected in this directory, corresponding to the "代码清单 N-M" (Listing N-M) caption blocks in the manuscript.
+
+### Environment
 
 ```bash
-- JDK：21
-- IDE：IntelliJ IDEA（社区版即可）
-- 构建工具：Gradle 9.8.1（Kotlin DSL）
-- 语言与核心依赖：Kotlin 2.4.21、Ktor 3.6.0（ktor-bom 收口）、Exposed 1.5.1（exposed-bom 收口）、kotlinx-coroutines 1.11.0、kotlinx-serialization 1.9.0、JUnit 6.1.3
-- 数据库：PostgreSQL（数据访问层经 R2DBC 驱动连接）
+- JDK: 21
+- IDE: IntelliJ IDEA (Community Edition is sufficient)
+- Build tool: Gradle 9.8.1 (Kotlin DSL)
+- Language and core dependencies: Kotlin 2.4.21, Ktor 3.6.0 (unified via ktor-bom), Exposed 1.5.1 (unified via exposed-bom), kotlinx-coroutines 1.11.0, kotlinx-serialization 1.9.0, JUnit 6.1.3
+- Database: PostgreSQL (the data access layer connects via the R2DBC driver)
 ```
 
-### 目录结构
+### Directory Structure
 
 ```
 src/
-├── 代码清单1-* … 代码清单34-*   # 第 1-34 章，共 144 个清单文件（命名「代码清单N-M_ 描述.扩展名」）
-└── extracted_code_manifest.json   # 全部清单索引（title/lang/chapter_file/line/extracted_file/source）
+├── 代码清单1-* … 代码清单34-*   # Chapters 1-34, 144 listing files in total (named 代码清单N-M_ 描述.扩展名)
+└── extracted_code_manifest.json   # Index of all listings (title/lang/chapter_file/line/extracted_file/source)
 ```
